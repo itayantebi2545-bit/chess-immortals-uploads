@@ -1,0 +1,9 @@
+# Chess Immortals upload log
+
+One line per video scheduled on YouTube (newest last). Read before picking the next game and song:
+never repeat a game, and never use the same song as the previous video (prefer the song used longest ago).
+
+| made | game | song (library id) | publishes (New York) | link |
+|---|---|---|---|---|
+| 2026-12-20 | Alien Gambit (Witty Alien's Caro-Kann trap) | space_slowed | 2026-12-21 15:00 | https://youtube.com/shorts/9TDDuh5Wb-0 |
+| 2026-12-21 | Stafford Gambit queen-sacrifice trap | et | 2026-12-22 15:00 | https://youtube.com/shorts/0Q4TFk88C5o |
