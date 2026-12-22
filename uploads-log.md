@@ -9,3 +9,4 @@ never repeat a game, and never use the same song as the previous video (prefer t
 | 2026-12-21 | Stafford Gambit queen-sacrifice trap | et | 2026-12-22 15:00 | https://youtube.com/shorts/0Q4TFk88C5o |
 | 2026-12-21 | Budapest Gambit (Kieninger Trap) | montagem_sentar_slowed | 2026-12-23 15:00 | https://youtube.com/shorts/qYmC67-F3xI |
 | 2026-12-21 | Spassky vs Bronstein, Leningrad 1960 (King's Gambit, the From Russia with Love game) | unslept_funk_slowed | 2026-12-24 15:00 | https://youtube.com/shorts/_tp609OiQxQ |
+| 2026-12-22 | The Gold Coins Game (Levitsky vs Marshall, Breslau 1912, 23...Qg3!!) | ultimate_aura_funk | 2026-12-25 15:00 | https://youtube.com/shorts/eA6J5Sa8jyQ |
