@@ -13,3 +13,4 @@ never repeat a game, and never use the same song as the previous video (prefer t
 | 2026-12-23 | Fischer vs Benko, US Championship, New York 1963 (19.Rf6!!, Benko resigned) | my_ordinary_life | 2026-12-26 15:00 | https://youtube.com/shorts/yRFj4GOgsg0 |
 | 2026-12-24 | Paulsen vs Morphy, 1st American Chess Congress, New York 1857 (17...Qxf3!! queen sacrifice, Paulsen resigned after 28...Be3) | space_slowed | 2026-12-27 15:00 | https://youtube.com/shorts/VvAX3N1ualw |
 | 2026-12-25 | Robert Byrne vs Bobby Fischer, US Championship, New York 1963 (15...Nxf2!! and 18...Nxg2!!, Byrne resigned after 21...Qd7) | et | 2026-12-28 15:00 | https://youtube.com/shorts/iV8e4VzgiV0 |
+| 2026-12-28 | Bobby Fischer vs Reuben Fine, New York 1963, casual game (Evans Gambit, 14.h4! and 17.Qg3!!, Fine resigned) | montagem_sentar_slowed | 2026-12-29 15:00 | https://youtube.com/shorts/qzLaGzwrtAk |
